@@ -59,6 +59,15 @@ CloudHub:
 
 2.**Deploy applications** to the respective environments (Development, UAT, and Production) based on branch activity and merged pull requests.
 
+
+
+
+![setup drawio](https://github.com/user-attachments/assets/e2765654-219b-491c-a1b0-2065fec73c68)
+
+
+
+
+
 __**GitHub Actions Pipeline Breakdown**__
 
 _**Event Triggers**_
